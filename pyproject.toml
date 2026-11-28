@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "voice2voice"
-version = "0.1.0"
+version = "0.1.1"
 description = "Synchronous and asynchronous Python SDK for the Voice2Voice Translator API"
 readme = "README.md"
 requires-python = ">=3.9"
@@ -38,6 +38,11 @@ classifiers = [
     "Topic :: Multimedia :: Sound/Audio",
     "Topic :: Software Development :: Libraries :: Python Modules",
 ]
+
+[project.urls]
+Homepage = "https://github.com/ehsanulhaqislamyar-star/voice2voice-python"
+Repository = "https://github.com/ehsanulhaqislamyar-star/voice2voice-python"
+Issues = "https://github.com/ehsanulhaqislamyar-star/voice2voice-python/issues"
 
 [project.optional-dependencies]
 dev = [
